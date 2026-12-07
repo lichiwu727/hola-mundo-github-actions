@@ -1,0 +1,11 @@
+{
+  "name": "hola-mundo-node",
+  "version": "1.0.0",
+  "description": "App Hola Mundo en Node.js con CI/CD en GitHub Actions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
